@@ -9,7 +9,7 @@ gem 'bootsnap', '>= 1.1.0', require: false
 gem 'jwt'
 gem 'mime-types'
 gem 'nokogiri'
-gem 'puma', '~> 7.2'
+gem 'puma', '~> 8.1'
 gem 'rails', '~> 8.1.4.1'
 gem 'rexml'
 gem 'sentry-rails', '~> 5.13'
